@@ -4,8 +4,8 @@
 
 Keep guests, tables and dinner choices in one list. The Excel planner has space for 400 guests and eight menu choices. It totals each dish and flags missing tables, unanswered meal choices and dishes that don’t match the menu.
 
-- [Download the Excel planner](https://github.com/2024frank/wedding-guest-list-template/raw/refs/heads/main/wedding-guest-list.xlsx) for live counts and meal dropdowns.
-- [Download the CSV sample](https://github.com/2024frank/wedding-guest-list-template/raw/refs/heads/main/wedding-guest-list.csv) to import into another app.
+- [Download the Excel planner](https://github.com/2024frank/wedding-guest-list-template/releases/download/v1.0.0/wedding-guest-list.xlsx) for live counts and meal dropdowns.
+- [Download the CSV sample](https://github.com/2024frank/wedding-guest-list-template/releases/download/v1.0.0/wedding-guest-list.csv) to import into another app.
 - [Preview the printable wedding kit](./sample.pdf) with four card designs, table signs and a catering sheet.
 
 ## Try it with eight guests
@@ -19,7 +19,7 @@ On **Guests**, change Elena Rossi’s meal from Salmon to Chicken. Open **Meal t
 
 ## From guest list to place cards
 
-[Download the free Sprig & Seat proof maker](https://github.com/2024frank/wedding-guest-list-template/raw/refs/heads/main/Sprig-and-Seat-Proof.html) and open the saved HTML file in your browser. It works offline. Your guests’ names and meal choices stay on your device.
+[Download the free Sprig & Seat proof maker](https://github.com/2024frank/wedding-guest-list-template/releases/download/v1.0.0/Sprig-and-Seat-Proof.html) and open the saved HTML file in your browser. It works offline. Your guests’ names and meal choices stay on your device.
 
 Copy the filled rows in columns A to C and paste them into the studio. Pick a design and print a **free watermarked proof** at actual size. Each finished card measures 3½ × 2 inches. US Letter and A4 both fit four folded cards or eight flat cards.
 
